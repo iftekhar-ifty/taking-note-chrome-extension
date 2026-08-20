@@ -30,3 +30,7 @@ Turn on **Developer mode**, click **Load unpacked**, and select the project fold
 That's it. The extension will appear in Chrome and you can pin it to the toolbar. 
 
 
+## Author
+
+Built as a simple Chrome extension for managing notes and tasks while browsing the web.
+
