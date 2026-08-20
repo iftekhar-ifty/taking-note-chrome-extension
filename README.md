@@ -4,6 +4,7 @@ A simple Chrome extension for saving notes and keeping track of tasks while brow
 
 You can create a note, add a title and checklist, set a reminder date, and save the current page URL with it. Later, you can come back to the note and open the saved page again.
 
+
 ## Features
 
 * Create notes with a title
@@ -26,6 +27,6 @@ chrome://extensions
 
 Turn on **Developer mode**, click **Load unpacked**, and select the project folder.
 
-That's it. The extension will appear in Chrome and you can pin it to the toolbar.
+That's it. The extension will appear in Chrome and you can pin it to the toolbar. 
 
 
